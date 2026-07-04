@@ -1,0 +1,11 @@
+# Local secrets — never commit
+.env
+/data/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.db
+
+# Personal Claude Code permission settings
+.claude/settings.local.json
